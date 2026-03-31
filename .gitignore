@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data (Too large for GitHub)
+data/
+results/comparacion_estrategias.csv
+
+# Logs
+*.log
+cufile.log
+
+# OS
+.DS_Store
+.directory

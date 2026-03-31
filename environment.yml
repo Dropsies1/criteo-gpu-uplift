@@ -1,0 +1,19 @@
+name: rapids-criteo
+channels:
+  - nvidia
+  - rapidsai
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - cudf=24.02
+  - cuml=24.02
+  - xgboost
+  - polars
+  - pandas
+  - pyarrow
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pip:
+    - -r requirements.txt
