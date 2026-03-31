@@ -1,5 +1,7 @@
 # Proyecto CRITEO: Modelado Predictivo con GPU (Uplift Data)
 
+![Performance Dashboard](results/dashboard_comparacion_estrategias.png)
+
 Este repositorio contiene un proyecto de Ciencia de Datos enfocado en el procesamiento masivo y modelado predictivo utilizando el dataset **CRITEO** (~14 millones de registros). El objetivo es abordar el desbalance extremo de clases utilizando aceleración por hardware (NVIDIA RTX 4070) y estrategias avanzadas de balanceo.
 
 ## Estructura del Proyecto
@@ -64,4 +66,5 @@ Para replicar este entorno de trabajo con Miniconda o Anaconda:
 3. (Opcional) Descargar el dataset de Criteo y colocarlo en `data/raw/CRITEO.parquet`.
 
 ## Resultados
-El modelo final (Estrategia 4) logra métricas de alta precisión operando sobre millones de registros en menos de 1 minuto, gracias a la integración nativa de CUDA en todo el pipeline de datos.
+
+El modelo final (Estrategia 4: Resampling a Gran Escala) logra métricas sobresalientes permitiendo identificar la clase minoritaria con un **Recall de 0.88** y un **AUC-ROC de 0.93**, operando sobre millones de registros en menos de 1 minuto, gracias a la integración nativa de CUDA en todo el pipeline de datos.
